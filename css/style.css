@@ -1968,3 +1968,34 @@ html {
         font-size: 28px;
     }
 }
+
+
+/* ============================================
+   City & SEO Landing Pages - Shared Styles
+   新增城市页与 SEO 主题页共用样式（页面专属样式内联在各页面中）
+   ============================================ */
+.location-item a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* ============================================
+   Mobile Reading Refinement - Section Titles
+   手机端标题阅读优化（按阅读习惯断行、控制字号行高）
+   ============================================ */
+@media (max-width: 768px) {
+    .section-header { margin-bottom: 42px; }
+    .section-title { font-size: 30px; line-height: 1.32; letter-spacing: -0.3px; }
+    .section-title::after { width: 64px; height: 4px; bottom: -10px; }
+    .section-subtitle { font-size: 16px; line-height: 1.72; margin-top: 20px; }
+    .hero-content h1 { font-size: 34px; line-height: 1.28; }
+}
+@media (max-width: 480px) {
+    .section-header { margin-bottom: 36px; }
+    .section-title { font-size: 25px; line-height: 1.36; }
+    .section-subtitle { font-size: 15px; line-height: 1.7; margin-top: 18px; }
+    .hero-content h1 { font-size: 29px; line-height: 1.3; }
+    .hero-content p { line-height: 1.7; }
+}
