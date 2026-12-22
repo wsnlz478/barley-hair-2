@@ -49,6 +49,8 @@
 </style>
 </head>
 <body>    
+<!-- ===== 站点头部 / 主导航（公共板块） ===== -->
+<!-- ===== 站点头部 / 主导航（公共板块） ===== -->
 <header class="header">        
 <nav class="main-nav">            
 <div class="container">                
@@ -108,6 +110,8 @@
     </section>
 <section class="section">        
 <div class="container">            
+<!-- ===== Comprehensive FAQ ===== -->
+<!-- ===== Comprehensive FAQ ===== -->
 <div class="section-header">                
 <h2 class="section-title">Comprehensive FAQ</h2>
 <p class="section-subtitle">Browse by category or view all questions</p>
@@ -427,6 +431,8 @@
     </section>
 <section class="section section-alt">        
 <div class="container">            
+<!-- ===== What Our Patients Say ===== -->
+<!-- ===== What Our Patients Say ===== -->
 <div class="section-header">                
 <h2 class="section-title">What Our Patients Say</h2>
 <p class="section-subtitle">Real stories from international patients who chose Barley</p>
@@ -503,6 +509,8 @@
     </section>
 <section class="section section-alt">        
 <div class="container">            
+<!-- ===== Contact Us ===== -->
+<!-- ===== Contact Us ===== -->
 <div class="section-header">                
 <h2 class="section-title">Contact Us</h2>
 <p class="section-subtitle">Get in touch with our international patient team</p>
@@ -535,6 +543,8 @@
             </div>
         </div>
     </section>
+<!-- ===== 站点底部（公共板块） ===== -->
+<!-- ===== 站点底部（公共板块） ===== -->
 <footer class="footer">        
 <div class="container">            
 <div class="footer-grid">                
@@ -655,8 +665,30 @@ function filterFAQ(category) {
     });
 }
 </script>
+<!-- ===== 表单组件配置（必须先于 JS 加载） ===== -->
+<script>
+// Form widget configuration
+window.ZF_FORM_CONFIG = {
+wechat: "15810155700",
+qrcode: { enable: false, src: "/images/erweima.jpg" },
+display: {
+pcFloat: true,
+mobileMode: "mini"
+},
+wechatRow: {
+enable: false
+},
+language: {
+enable: true,
+showSwitch: false,
+default: "en"
+}
+};
+</script>
+<!-- ===== 表单组件脚本 ===== -->
 <script src="https://www.zhifazhifa.com/sendemail/form2026.js"></script>
-<script>    window.ZF_FORM_CONFIG = {        wechat: "15810155700",        qrcode: { enable: false, src: "/images/erweima.jpg" },        display: {            pcFloat: true,            mobileMode: 'mini'        },        wechatRow: {            enable: false        },        language: {            enable: true,            showSwitch: false,            default: "en"        }    };    </script>
+<!-- ===== 站点交互脚本（公共板块） ===== -->
+<!-- ===== 站点交互脚本（公共板块） ===== -->
 <script src="/js/main.js"></script>
 </body>
 </html>
